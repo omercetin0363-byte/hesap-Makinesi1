@@ -1,2 +1,13 @@
-# Auto detect text files and perform LF normalization
+adailksayı = int(input("ilk sayıyı giriniz: "))
+ikincilsayı = int(input("ikinci sayıyı giriniz: "))
+islem = input("yapmak istediginiz islemi giriniz (+,-,*,/) ")
+print("sonuç: ", end="")
+if islem == "+":
+    print(str(ilksayı + ikincilsayı))
+elif islem == "-":
+    print(str(ilksayı - ikincilsayı))
+elif islem == "*":
+    print(str(ilksayı * ikincilsayı))
+elif islem == "/":
+    print(str(ilksayı / ikincilsayı))# Auto detect text files and perform LF normalization
 * text=auto
